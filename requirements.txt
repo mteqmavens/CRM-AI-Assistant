@@ -1,0 +1,8 @@
+streamlit
+ollama
+openai-whisper
+pyttsx3
+gtts
+pandas
+numpy
+scikit-learn
